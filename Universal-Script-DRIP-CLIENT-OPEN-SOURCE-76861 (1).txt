@@ -39,7 +39,7 @@ local Window = redzlib:MakeWindow({
 
 Window:AddMinimizeButton({
 	Button = {
-		Image = "rbxassetid://72495850369898"
+		Image = "rbxassetid://132840984305010"
 	},
 	Corner = {
 		CornerRadius = UDim.new(0, 2)
@@ -52,7 +52,7 @@ Window:AddMinimizeButton({
 })
 local args = {
     [1] = "RolePlayName",
-    [2] = "This Script Was Leaked by team Illuminati & WxDevelopee"
+    [2] = ""
 }
 
 game:GetService("ReplicatedStorage").RE:FindFirstChild("1RPNam1eTex1t"):FireServer(unpack(args))
