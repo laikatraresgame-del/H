@@ -33,8 +33,8 @@ if not redzlib then error("deu red") end
 workspace.FallenPartsDestroyHeight = -math.huge
 
 local Window = redzlib:MakeWindow({
-    Title = "Drip Client | crédito brasileiro | Brookhaven Rp 🏡 ",
-    SaveFolder = "redz Hub | Brookhaven RP.lua"
+    Title = "HavenXclient | crédito brasileiro | Brookhaven Rp 🏡 ",
+    SaveFolder = "Haven Hub | Brookhaven RP.lua"
 })
 
 Window:AddMinimizeButton({
